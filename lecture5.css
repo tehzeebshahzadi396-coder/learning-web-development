@@ -1,0 +1,21 @@
+.Container {
+    display: flex;
+     justify-content:space-between;
+}
+.box {
+    height: 50px;
+    width: 100px;
+    background-color:brown;
+    margin: 10px;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: darkgrey;
+}
+.links {
+    display: flex;
+    gap: 2opx;
+}
