@@ -1,0 +1,30 @@
+.body{
+    font-family: Arial, sans-serif;
+}
+.section{
+    padding-top:80px;
+    padding-bottom:80px;
+}
+.card{
+    border:none;
+    border-radius:12px;
+}
+.card img{
+    height:260px;
+    object-fit:cover;
+}
+.btn{
+    border-radius:8px;
+}
+.footer{
+    margin-top:50px;
+}
+p{
+    line-height:1.8;
+}
+.project-img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+}
